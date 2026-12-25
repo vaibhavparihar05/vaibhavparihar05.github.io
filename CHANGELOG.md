@@ -17,3 +17,7 @@ Every update is recorded here: date, what changed, why.
   available on request by email (no personal document published).
 - **Next:** Create the Pages repo, push, enable Pages, verify live,
   add the URL to GitHub profile + LinkedIn.
+
+## 2026-12-25 — Guardian card updated
+
+- Cloud Cost & Security Guardian card now reflects v0.1.0 live: 13 rules, 23 tests, CI green, synthetic demo data labelled, AWS provider beta.
