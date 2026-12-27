@@ -2,6 +2,17 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-27 — Numbers refresh round 6
+
+- **What:** PIOS card → focus sessions with honest time counting,
+  50 tests, still labelled in progress. Job Tracker card → reminders
+  digest, 65 backend + 41 frontend tests, CI green. E-Shop card →
+  PWA with offline fallback, 67 tests, CI green. Guardian card
+  unchanged at v0.4.0 (18 rules, 42 tests). GitHub profile README and
+  BUILD_IN_PUBLIC log refreshed with the same numbers.
+- **Why:** Same-day increments shipped after round 5; cards must state
+  current, verifiable numbers only.
+
 ## 2026-12-27 — Numbers refresh round 5
 
 - **What:** PIOS card → knowledge graph of notes/tasks/tags, 44 tests,
