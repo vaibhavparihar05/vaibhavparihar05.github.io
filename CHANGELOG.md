@@ -2,6 +2,19 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-27 — Numbers refresh round 4
+
+- **What:** PIOS card → weekly review with honest activity tracking,
+  37 tests, still labelled in progress. Job Tracker card → analytics
+  (funnel, weekly trend, stale detection), 51 backend + 31 frontend
+  tests. E-Shop card → relevance search with typo tolerance and
+  suggestions, 55 tests. Guardian card unchanged at v0.4.0 (18 rules,
+  42 tests). GitHub profile README and BUILD_IN_PUBLIC log refreshed
+  with the same numbers.
+- **Why:** Same-day increments shipped after round 3; cards must match
+  shipped reality, no stale numbers, no fabrication, no AWS
+  certification claim.
+
 ## 2026-12-27 — Numbers refresh round 3
 
 - **What:** PIOS card → recurring tasks and reminders, 31 tests, still
