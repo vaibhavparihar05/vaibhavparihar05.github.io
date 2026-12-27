@@ -2,6 +2,17 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-27 — Numbers refresh round 7
+
+- **What:** PIOS card → journal with mood/energy tracking, 61 tests,
+  still labelled in progress. Job Tracker card → interview-prep
+  tracking, 77 backend + 47 frontend tests, CI green. E-Shop card →
+  REST API, 75 tests, CI green. Guardian card unchanged at
+  v0.4.0 (18 rules, 42 tests). GitHub profile README and
+  BUILD_IN_PUBLIC log refreshed with the same numbers.
+- **Why:** Same-day increments shipped after round 6; cards must state
+  current, verifiable numbers only.
+
 ## 2026-12-27 — Numbers refresh round 6
 
 - **What:** PIOS card → focus sessions with honest time counting,
