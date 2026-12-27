@@ -2,6 +2,19 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-27 — Project cards refreshed to current reality
+
+- **What:** Guardian card → v0.4.0 (18 rules, scan diffing, scan
+  history/trend, 42 tests, CI green, AWS+GCP providers beta/unverified,
+  synthetic demo labelled). PIOS card → hybrid lexical + local
+  LSA-embedding search, 15 tests, CI + CodeQL green, still labelled
+  in progress. Job Tracker card → cloud platform phase (hardened
+  containers, Terraform AWS design validated/not applied, gated
+  build-only CD, Dependabot major-version guardrails, not deployed).
+  Proof strip 3 flagships → 4 projects.
+- **Why:** Cards must match shipped reality; no stale numbers, no
+  fabrication, no AWS certification claim.
+
 ## 2026-12-25 — Initial portfolio site
 
 - **What:** Static portfolio built locally for GitHub Pages
