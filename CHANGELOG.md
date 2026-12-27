@@ -2,6 +2,19 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-27 — Numbers refresh round 2
+
+- **What:** Job Tracker card → 37 backend + 22 frontend tests, React +
+  TypeScript frontend named (tags + skills list updated). PIOS card →
+  25 tests, daily plan and export/import with dry-run named, still
+  labelled in progress. E-Shop card → wishlist, coupons with GST-aware
+  discount breakdown, product reviews with ratings, 36 tests. Guardian
+  card unchanged at v0.4.0 (18 rules, 42 tests). GitHub profile README
+  refreshed with the same numbers.
+- **Why:** Same-day increments shipped after the first refresh; cards
+  must match shipped reality, no stale numbers, no fabrication, no AWS
+  certification claim.
+
 ## 2026-12-27 — Project cards refreshed to current reality
 
 - **What:** Guardian card → v0.4.0 (18 rules, scan diffing, scan
