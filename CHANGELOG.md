@@ -2,6 +2,15 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-28 — Numbers refresh round 8 (weekly health check)
+
+- **What:** Job Tracker card → contacts/referral pipeline, 90 backend
+  + 52 frontend tests, CI green. PIOS card → habits + goals/key
+  results, 67 tests, in progress. E-Shop card → loyalty points,
+  86 tests, CI green. Guardian card → v0.6.0, 20 rules, 55 tests.
+  Profile README + BUILD_IN_PUBLIC refreshed with same numbers.
+- **Why:** Cards must state current, verifiable numbers only.
+
 ## 2026-12-27 — Numbers refresh round 7
 
 - **What:** PIOS card → journal with mood/energy tracking, 61 tests,
