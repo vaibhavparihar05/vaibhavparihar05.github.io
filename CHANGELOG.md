@@ -2,6 +2,17 @@
 
 Every update is recorded here: date, what changed, why.
 
+## 2026-12-30 — Numbers refresh round 9
+
+- **What:** PIOS card → export/import v2 (habits/check-ins, journal,
+  goals/key results, focus; v1 backups still import), 77 tests, in
+  progress. Guardian card → v0.10.0, 29 checks, 94 tests, CI green,
+  AWS/GCP beta/unverified, synthetic demo labelled. Profile README
+  and BUILD_IN_PUBLIC refreshed with the same numbers.
+- **Why:** The 29 Dec PIOS and Guardian increments left the public
+  cards stating stale counts; cards must state current, verifiable
+  numbers only.
+
 ## 2026-12-28 — Numbers refresh round 8 (weekly health check)
 
 - **What:** Job Tracker card → contacts/referral pipeline, 90 backend
